@@ -52,7 +52,7 @@ const ContactScreen = () => {
     setLoading(true);
     try {
       // Copy to clipboard as fallback and show success
-      const mailtoLink = `mailto:samrajnee05@gmail.com,sanjanav0610@gmail.com?subject=${encodeURIComponent(formData.subject)}&body=${encodeURIComponent(`Name: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}`)}`;
+      const mailtoLink = `mailto:anupamwork27@gmail.com?subject=${encodeURIComponent(formData.subject)}&body=${encodeURIComponent(`Name: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}`)}`;
       
       // Try to open email client
       window.location.href = mailtoLink;
@@ -98,23 +98,11 @@ const ContactScreen = () => {
               <p>Your email client is opening. Please send the email to complete your message.</p>
               <p className={styles.emailInfo}>If your email client didn't open, copy one of these email addresses:</p>
               <div className={styles.emailBox}>
-                <code>samrajnee05@gmail.com</code>
+                <code>anupamwork27@gmail.com</code>
                 <button 
                   className={styles.copyBtn}
                   onClick={() => {
-                    navigator.clipboard.writeText('samrajnee05@gmail.com');
-                    alert('Email copied to clipboard!');
-                  }}
-                >
-                  Copy
-                </button>
-              </div>
-              <div className={styles.emailBox}>
-                <code>sanjanav0610@gmail.com</code>
-                <button 
-                  className={styles.copyBtn}
-                  onClick={() => {
-                    navigator.clipboard.writeText('sanjanav0610@gmail.com');
+                    navigator.clipboard.writeText('anupamwork27@gmail.com');
                     alert('Email copied to clipboard!');
                   }}
                 >
@@ -182,15 +170,13 @@ const ContactScreen = () => {
         <Card className={styles.infoCard}>
           <h3 className={styles.infoTitle}>Contact Information</h3>
           <div className={styles.infoItem}>
-            <span className={styles.infoLabel}>📧 Email 1:</span>
-            <a href="mailto:samrajnee05@gmail.com" className={styles.infoLink}>
-              samrajnee05@gmail.com
-            </a>
+            <span className={styles.infoLabel}>👤 Owner:</span>
+            <p>Anupam Dwivedi</p>
           </div>
           <div className={styles.infoItem}>
-            <span className={styles.infoLabel}>📧 Email 2:</span>
-            <a href="mailto:sanjanav0610@gmail.com" className={styles.infoLink}>
-              sanjanav0610@gmail.com
+            <span className={styles.infoLabel}>📧 Email:</span>
+            <a href="mailto:anupamwork27@gmail.com" className={styles.infoLink}>
+              anupamwork27@gmail.com
             </a>
           </div>
           <div className={styles.infoItem}>
